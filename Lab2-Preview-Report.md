@@ -2,9 +2,11 @@ Booting process of an embedded system board
 
 Introduction
 
-即嵌入式系統的啟動(引導)過程，booting對電腦系統是指初始化、開機的意思，而開機後所需執行的第一段程式也就是boot loader，
+即嵌入式系統的啟動(引導)過程，booting對電腦系統是指初始化、開機的意思，而開機後所需執
 
-負責初始化硬體及提供參數；本次lab將會使用兩種方法來boot電腦，其中第一種方法中所安裝的U-boot就是標準的boot loader。
+行的第一段程式也就是boot loader，負責初始化硬體及提供參數；本次lab將會使用兩種方法來
+
+boot電腦，其中第一種方法中所安裝的U-boot就是標準的boot loader。
 
 Related parts of our lab
 
@@ -16,7 +18,9 @@ Related parts of our lab
 
 2.安裝U-boot (步驟較多不詳細說明)。
 
-3.設定Trivial File Transfer Protocol(TFTP) Server並藉由kermit 使板子相連，然後再設定U-Boot environment。
+3.設定Trivial File Transfer Protocol(TFTP) Server並藉由kermit 使板子相連，然後再
+
+設定U-Boot environment。
 
 4.在SD卡安裝kernal與rootfs。
 
@@ -50,7 +54,9 @@ file system：負責控制數據如何被儲存與檢索，藉由分割數據的
 
 Related parts of our lab
 
-本次實驗將會安裝kernal並分割空間，了解kernal與file system的功能與運作也對實驗的理解有幫助。
+本次實驗將會安裝kernal並分割空間，了解kernal與file system的功能與運作也對實驗的理解
+
+有幫助。
 
 Questions about the topic or our lab
 目前大概沒有。
