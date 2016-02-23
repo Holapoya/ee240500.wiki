@@ -1,6 +1,6 @@
-Booting process of an embedded system board
+**Booting process of an embedded system board**
 
-Introduction
+**Introduction**
 
 即嵌入式系統的啟動(引導)過程，booting對電腦系統是指初始化、開機的意思，而開機後所需執
 
@@ -8,7 +8,7 @@ Introduction
 
 boot電腦，其中第一種方法中所安裝的U-boot就是標準的boot loader。
 
-Related parts of our lab
+**Related parts of our lab**
 
 本次實驗有兩中方法，下面會概述大致的步驟。
 
@@ -34,13 +34,13 @@ Related parts of our lab
 
 3.載入kernel/ramfs後boot，確認有沒有登入畫面(成功)。
 
-Questions about the topic or our lab
+**Questions about the topic or our lab**
 
 目前似乎沒有。
 
-OS kernel and file system
+**OS kernel and file system**
 
-Introduction
+**Introduction**
 
 OS kernel：負責管理軟體的輸入/輸出資料，並將資料轉換為數據處理的指令後  
 
@@ -50,12 +50,12 @@ file system：負責控制數據如何被儲存與檢索，藉由分割數據的
 
 空間良好地被運用，而使用者只須記得檔案的名稱及儲存的目錄位址即可。
 
-Related parts of our lab
+**Related parts of our lab**
 
 本次實驗將會安裝kernal並分割空間，了解kernal與file system的功能與運作也對實驗的理解
 
 有幫助。
 
-Questions about the topic or our lab
+**Questions about the topic or our lab**
 
 目前大概沒有。
