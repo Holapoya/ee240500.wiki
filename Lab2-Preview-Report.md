@@ -38,6 +38,8 @@ boot電腦，其中第一種方法中所安裝的U-boot就是標準的boot loade
 
 目前似乎沒有。
 
+
+
 **OS kernel and file system**
 
 **Introduction**
