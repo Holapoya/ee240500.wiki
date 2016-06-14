@@ -165,6 +165,7 @@ Simpleide
 XBee
 ### 電路
 蜂鳴器電路
+![](https://github.com/Holapoya/ee240500/blob/master/000.png)
 
 光敏電阻電路
 
