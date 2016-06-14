@@ -41,6 +41,12 @@ Key code
     	context.restore();
     }
 
+
+模擬車圖：
+
+
+![](https://github.com/Holapoya/ee240500/blob/master/3.JPG)
+
 %判定車子現在狀態
 
     function keypress_handler(event)
