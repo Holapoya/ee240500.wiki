@@ -57,7 +57,8 @@ Key code
 右轉180度----way = way+2
 
 由於code方面太複雜及冗長，這部分不附上，大致的策略是讓Boe-Bot Robot沿著當前左方的牆壁或是領地，由外向內將地圖做地毯式的探索，而車子的決策方式如下：
- 
+ ![http://imgur.com/UiHoqmi](http://imgur.com/UiHoqmi)
+
 
 
 
