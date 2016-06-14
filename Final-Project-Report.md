@@ -149,11 +149,19 @@ Key code
 如此便能繪製出地圖了！
 
 ## 使用的器材及工具
-### Nitrogen6x board
-### Boe-Bot Robot(車子)
-### C語言
-### Simpleide
-### XBee
+Nitrogen6x board
+
+
+Boe-Bot Robot(車子)
+
+
+C語言
+
+
+Simpleide
+
+
+XBee
 ### 電路
 蜂鳴器電路
 
